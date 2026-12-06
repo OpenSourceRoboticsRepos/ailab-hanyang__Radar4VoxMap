@@ -102,7 +102,8 @@ Repeat runs: final drift 2.01 %, 0.60 %, 0.78 % (ATE 5.5, 3.1, 2.0 m), all PASS.
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/ICRA/2025/repos/ailab-hanyang__Radar4VoxMap
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/ailab-hanyang__Radar4VoxMap.git
+cd ailab-hanyang__Radar4VoxMap
 docker build --progress=plain -t osrr/ailab-hanyang__radar4voxmap:demo .
 docker run --rm --name osrr_radar4voxmap osrr/ailab-hanyang__radar4voxmap:demo
 # variants: -e SYN_RAMP=0 (moving start) -e SYN_MOVERS=0 -e SYN_CLUTTER=0; /docker/run_demo.sh 2d [n_frames]
